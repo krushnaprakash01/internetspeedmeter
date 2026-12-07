@@ -1,6 +1,6 @@
 # Laptop Internet Speed Meter (Offline Native Windows Widget)
 
-A **100% offline, browser-free native Windows 11 desktop application** built specifically for **`LAPTOP-IPMGESJT`**.
+A **100% offline, browser-free native Windows 11 desktop application** 
 
 - **Zero Browser / Zero Localhost Web Server**: Pure native `.NET` WinForms + GDI+ hardware-buffered desktop application.
 - **Top-Right 160×55 Toggle Widget**: Compact Always-on-Top floating meter anchored to the top-right corner of your laptop screen showing live Download, Upload, unit, ping, and load bar.
