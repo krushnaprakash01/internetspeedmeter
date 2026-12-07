@@ -1,0 +1,6 @@
+# Personal local telemetry data, history, and exports (kept offline on your PC)
+data/
+*.log
+*.tmp
+Thumbs.db
+desktop.ini
