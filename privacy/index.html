@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>NetDial - Internet Speed Meter | Privacy policy</title>
+<style>
+:root{color-scheme:light dark;--bg:#f5f8fa;--ink:#172637;--accent:#066766;--muted:#53647a;--line:#cad8db;--panel:#e5eeef}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1521;--ink:#e6eef5;--accent:#5fe2c1;--muted:#a7bad0;--line:#294054;--panel:#192c3e}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.66 system-ui,"Segoe UI",sans-serif}
+main{max-width:740px;padding:clamp(25px,6vw,68px) clamp(20px,5vw,44px) 74px;margin:auto}
+header{margin-bottom:30px;border-bottom:1px solid var(--line);padding-bottom:22px}
+.brand{font-weight:700;color:var(--accent);display:flex;align-items:center;gap:11px;line-height:1.4}
+.mark{height:13px;width:25px;border:4px solid currentColor;border-bottom:0;border-radius:25px 25px 0 0;position:relative;flex-shrink:0}
+.mark:after{content:"";position:absolute;width:3px;height:12px;bottom:0;left:11px;background:currentColor;transform:rotate(40deg);transform-origin:bottom}
+h1{font-size:clamp(38px,7vw,56px);line-height:1.15;letter-spacing:-.04em;margin:22px 0 8px}
+h2{font-size:1.42em;line-height:1.32;letter-spacing:-.02em;margin:38px 0 11px}
+.by{font-size:.91em;color:var(--muted)} p{margin:0 0 16px} ul{padding-left:22px}li{padding-left:4px;margin:12px 0}li::marker{color:var(--accent)}
+code{font-size:.92em;background:var(--panel);padding:.1em .3em;border-radius:4px;overflow-wrap:anywhere}
+a{color:var(--accent);text-underline-offset:.2em}
+</style></head>
+<body><main>
+<header><div class="brand"><span class="mark" aria-hidden="true"></span>NetDial - Internet Speed Meter</div>
+<h1>Privacy policy</h1><div class="by">Krushnaprakash Bhende · Effective 12 December 2026</div></header>
+<p>NetDial is a Windows desktop app. You can monitor speeds and usage without an account or an internet connection. The app has no ads, analytics service or automatic crash reporting. It does not send your usage history, personal files or logs to the developer.</p>
+<h2>What stays on your PC</h2>
+<p>The app reads network interface counters, adapter details and connection state from Windows. It uses your computer name in the dashboard. The Apps tab can display local process names, process IDs, socket counts and remote addresses reported by Windows. It reads connection metadata without inspecting packet contents.</p>
+<p>Local files include your settings and selected adapter, plan and usage caps, daily totals, time-stamped history, speed test results and optional reports. A speed test record can include the adapter name, connection type, link speed and plan speeds. Error logs can include local file paths and exception details. The app may copy settings, usage, results and CSV exports from a previous local installation.</p>
+<p>The default data directory is <code>%LOCALAPPDATA%\InternetSpeedMeter</code>. Windows can redirect packaged app files to per-user package storage. Minute history defaults to 90 days. You can change the retention period under History. The app keeps up to 200 speed test results and rotates the local error log. Settings, daily totals, backups and exports may remain until you remove them.</p>
+<h2>When the app uses your network</h2>
+<p>Both recurring checks are off by default. A previously enabled schedule can persist across updates. Turn off background latency in <strong>Setup</strong> and scheduled tests in <strong>Speed</strong> for passive operation. Avoid starting a manual test or diagnosis if you want no test traffic.</p>
+<ul><li><strong>Background latency</strong> checks your gateway, Cloudflare at <code>1.1.1.1</code> and, if needed, Google at <code>8.8.8.8</code>.</li><li><strong>Slow-internet check</strong> reads Wi-Fi signal locally when available. It checks the gateway and responding route hops, tests reachability and sends test DNS queries for <code>example.com</code> and a generated subdomain to the configured resolver. It also asks Cloudflare&#x27;s public resolver about <code>example.com</code>. These are test names unrelated to your browsing history.</li><li><strong>Speed tests</strong> send and receive generated data using Cloudflare&#x27;s speed test service. They can use substantial bandwidth and count toward metered data allowances. The schedule on the Speed tab can repeat them in the background.</li></ul>
+<p>A network destination can see your source IP address, request timing and test traffic. Its operator handles those requests under its own policies. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare&#x27;s privacy policy</a> and <a href="https://developers.google.com/speed/public-dns/privacy">Google Public DNS privacy information</a>.</p>
+<h2>Your choices</h2>
+<p><strong>Setup → Copy diagnostics</strong> previews the app version, operating system, processor architecture, runtime and log entry count. Copying requires confirmation. <strong>Diag → Copy Summary</strong> can include adapter names, local or upstream addresses and test results. Anything you copy can be available to other apps and to clipboard history or sync if enabled in Windows. Review summaries and exported files before sharing them.</p>
+<p>To clear stored data, exit the app from its tray menu, save any reports you want to keep and remove the app&#x27;s own data folder. For a packaged installation, use Windows app settings to reset the app if available. Separately remove any reports, original legacy data and copies you saved elsewhere. Clearing settings also resets your preferences.</p>
+<h2>Contact</h2>
+<p>For privacy questions, contact Krushnaprakash Bhende through <a href="https://github.com/krushnaprakash01/internetspeedmeter/issues">the project&#x27;s support page</a>. Issues are public. Please omit personal details, IP addresses and raw log files.</p>
+</main></body></html>
