@@ -1,5 +1,7 @@
 # Laptop Internet Speed Meter (Offline Native Windows Widget)
 
+[**Open Internet Speed Meter website**](https://krushnaprakash01.github.io/internetspeedmeter/) · [NetDial on Microsoft Store](https://apps.microsoft.com/detail/9PN4RXWN0K59)
+
 A **100% offline, browser-free native Windows 11 desktop application** 
 
 - **Zero Browser / Zero Localhost Web Server**: Pure native `.NET` WinForms + GDI+ hardware-buffered desktop application.
