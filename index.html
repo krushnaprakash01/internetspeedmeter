@@ -1,1 +1,57 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NetDial - Internet Speed Meter</title></head><body style="font:18px system-ui,sans-serif;max-width:680px;margin:8vh auto;padding:0 5vw"><h1>NetDial - Internet Speed Meter</h1><p><a href="./privacy/">Privacy policy</a></p></body></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Internet Speed Meter for Windows</title>
+<meta name="description" content="Keep live upload and download speeds on your Windows taskbar. Explore local data usage, check your connection and export reports with Internet Speed Meter.">
+<link rel="icon" href="images/StoreMaster.png"><link rel="stylesheet" href="style.css"><script defer src="site.js"></script></head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 1h10v10H1zm12 0h10v10H13zM1 13h10v10H1zm12 0h10v10H13z"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.58.1.8-.26.8-.56v-2.2c-3.26.71-3.95-1.38-3.95-1.38-.53-1.35-1.3-1.71-1.3-1.71-1.06-.73.08-.71.08-.71 1.18.08 1.8 1.21 1.8 1.21 1.04 1.79 2.74 1.27 3.41.97.11-.76.41-1.27.75-1.57-2.6-.3-5.33-1.3-5.33-5.78 0-1.28.46-2.33 1.21-3.15-.12-.3-.52-1.49.12-3.11 0 0 .99-.32 3.22 1.2a11 11 0 0 1 5.86 0c2.23-1.52 3.22-1.2 3.22-1.2.64 1.62.24 2.81.12 3.11.75.82 1.21 1.87 1.21 3.15 0 4.49-2.74 5.48-5.35 5.77.42.36.79 1.07.79 2.17v3.23c0 .31.21.67.81.56A11.7 11.7 0 0 0 12 .6Z"/></symbol>
+<symbol id="android" viewBox="0 0 24 24"><path d="M2 17a10 10 0 0 1 20 0Z" fill="currentColor" stroke="none"/><path d="m5 4 3 5m11-5-3 5"/><path stroke="#080f19" stroke-width="2.3" d="M7 13h.1m9.8 0h.1"/></symbol>
+</defs></svg>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="images/StoreMaster.png" alt="">Internet Speed Meter</a>
+<nav id="links"><a href="#features">Features</a><a href="#screens">Screenshots</a><a href="#faq">FAQ</a></nav>
+<a class="github" aria-label="GitHub repository" href="https://github.com/krushnaprakash01/internetspeedmeter"><svg><use href="#git"/></svg> GitHub <span>↗</span></a>
+<button id="menu" aria-expanded="false" aria-controls="links" aria-label="Toggle navigation">☰</button>
+</div></header>
+<main>
+<section class="hero">
+<svg id="waves" viewBox="0 0 1500 650" preserveAspectRatio="none" aria-hidden="true"></svg>
+<div class="wrap grid">
+<div class="intro">
+<div class="eyebrow"><i></i> INTERNET SPEED METER</div>
+<h1>Your internet,<br><span>at a glance.</span></h1>
+<p>See live download and upload speeds right on your Windows taskbar. Track data usage and spot connection issues in a click.</p>
+<div class="actions"><a class="primary" href="https://apps.microsoft.com/detail/9PN4RXWN0K59"><svg><use href="#win"/></svg> Get it on Microsoft Store</a>
+<div class="planned"><svg><use href="#android"/></svg> Android <small>Testing</small></div></div>
+<div class="meta">Free for Windows 10 &amp; 11 <b>·</b> x64 <b>·</b> No ads</div>
+</div>
+<figure aria-label="Animated example of download and upload rates">
+<svg id="dial" viewBox="0 0 550 510" role="img" aria-label="Sample speedometer, in megabits per second"></svg>
+<figcaption><button id="demo" aria-label="Pause sample animation"><span>Ⅱ</span> Sample data</button></figcaption>
+</figure></div></section>
+<section class="wrap features" id="features" aria-label="Features">
+<article><svg><path d="M2 12h5l3-9 4 18 3-9h5"/></svg><h3>Live taskbar meter</h3><p>Watch both speeds as you work. Pin the widget or drag it anywhere.</p></article>
+<article><svg><path d="M3 3v18h18M8 16v-5m5 5V5m5 11V8"/></svg><h3>Usage history</h3><p>Compare the last hour, day or week. Export your data as CSV or PDF.</p></article>
+<article><svg><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M6 10h2l2-3 2 6 1-3h1"/></svg><h3>Network diagnostics</h3><p>Check your Wi-Fi signal, router and DNS to find the source of a slowdown.</p></article>
+<article><svg><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6Z M8 12l3 3 5-6"/></svg><h3>Private by default</h3><p>Usage history stays on your PC. No account, ads or analytics.</p></article>
+</section>
+<section id="screens" class="wrap block">
+<div class="eyebrow">WINDOWS APP</div><h2>Inside Internet Speed Meter</h2>
+<div class="tabs" aria-label="Choose a screenshot"><button aria-pressed="true">Live</button><button>History</button><button>Units</button><button>Diagnostics</button><button>Speed test</button></div>
+<div class="screen"><img id="shot" src="images/01-live.png" alt="Live rates and taskbar widget with sample data" loading="lazy"></div>
+<p id="caption" aria-live="polite">Live rates and taskbar widget · Sample data</p></section>
+<section class="wrap block faq" id="faq"><div class="eyebrow">FAQ</div><h2>Common questions</h2>
+<details><summary>Which devices can run Internet Speed Meter?</summary>Internet Speed Meter runs on x64 PCs with Windows 10 build 19041 or later, including Windows 11. The Android edition is in testing. The Windows app is listed as NetDial on the Microsoft Store.</details>
+<details><summary>How do I put the meter on my taskbar?</summary>Right-click the tray icon and choose “Pin Tile to Bottom Taskbar”. The 160 × 55 widget is an overlay and can extend above a thin taskbar. Click it to open the dashboard.</details>
+<details><summary>Does the meter use my data?</summary>The meter reads local adapter counters. Speed tests, diagnostics and optional latency checks use the network. Speed tests can use substantial data. Scheduled tests and background latency checks are off on new installs.</details>
+<details><summary>Why is my speed lower than my internet plan?</summary>The meter shows current traffic. It can read zero on an idle connection. To estimate available speed, open Speed and start a test. Check your units too — 100 Mbps equals 12.5 MB/s before overhead.</details>
+<details><summary>Is the speedometer on this page measuring my connection?</summary>No. It uses simulated readings to illustrate the two directions of traffic. The website runs no speed test.</details>
+</section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#top"><img src="images/StoreMaster.png" alt="">Internet Speed Meter</a><span>By Krushnaprakash Bhende</span>
+<a href="./privacy/">Privacy</a><a href="https://github.com/krushnaprakash01/internetspeedmeter/releases">Releases</a><a href="https://github.com/krushnaprakash01/internetspeedmeter/issues">Support ↗</a></div></footer>
+</body></html>
+
+
