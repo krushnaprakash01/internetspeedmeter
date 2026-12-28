@@ -2,8 +2,8 @@
 
 [**Open Internet Speed Meter website**](https://krushnaprakash01.github.io/internetspeedmeter/) · [NetDial on Microsoft Store](https://apps.microsoft.com/detail/9PN4RXWN0K59)
 
-[![Download Android test APK](https://img.shields.io/badge/Download_Android_APK-0.1.0_test-14765D?style=for-the-badge)](https://github.com/krushnaprakash01/internetspeedmeter/releases/download/android-v0.1.0/InternetSpeedMeter-0.1.0-test.apk)  
-[Direct APK download](https://github.com/krushnaprakash01/internetspeedmeter/releases/download/android-v0.1.0/InternetSpeedMeter-0.1.0-test.apk) · [Scan QR code](https://krushnaprakash01.github.io/internetspeedmeter/images/android-qr.png) · Android 8.0+ · Test build, device verification pending.
+[![Download Android test APK](https://img.shields.io/badge/Download_Android_APK-0.1.2_test-14765D?style=for-the-badge)](https://github.com/krushnaprakash01/internetspeedmeter/releases/download/android-v0.1.2/InternetSpeedMeter-0.1.2-test.apk)  
+[Direct APK download](https://github.com/krushnaprakash01/internetspeedmeter/releases/download/android-v0.1.2/InternetSpeedMeter-0.1.2-test.apk) · [Scan QR code](https://krushnaprakash01.github.io/internetspeedmeter/images/android-qr-012.png) · Android 8.0+ · Test build verified on the Android 16 emulator. Physical phone testing pending.
 
 A **100% offline, browser-free native Windows 11 desktop application** 
 
