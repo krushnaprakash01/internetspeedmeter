@@ -12,3 +12,4 @@ h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(55px,6.1vw,83px);line-height:1.04;
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media(max-width:920px){.grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:980px){.bar .brand{font-size:19px}.bar nav{gap:14px}}@media(max-width:680px){.bar .brand{font-size:16px;letter-spacing:-.5px;gap:6px}.bar .github{font-size:0;gap:0;padding:6px}.bar .github span{display:none}#menu{margin-left:2px}.bar .brand img{width:30px}}
+.qr{border:0;font-size:14px;max-width:410px}.qr summary{padding:12px 0;justify-content:center;color:#9ee5db;font-size:14px}.qr img{border-radius:10px}.qr[open]{text-align:center}.planned:hover{border-color:#53f2be}@media(min-width:921px){.qr summary{justify-content:flex-start}}@media(max-width:920px){.qr{margin:auto}}
